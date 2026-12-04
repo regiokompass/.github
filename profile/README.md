@@ -1,6 +1,6 @@
 # RegioKompass Schweiz
 
-[![Illustration from the RKS household budget guide](https://raw.githubusercontent.com/regiokompass/.github/main/profile/household-budget.svg)](https://data.rks.ch/data/swiss-household-budget/)
+[![RegioKompass Schweiz: Swiss jobs, data and local businesses](https://raw.githubusercontent.com/regiokompass/brand-assets/refs/heads/main/RKS-GitHub-organization-banner.svg)](https://rks.ch/)
 
 RegioKompass Schweiz (RKS) is an independent guide to living and working in Switzerland. Explore public statistics, find jobs and discover Swiss shops.
 
