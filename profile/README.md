@@ -11,3 +11,12 @@ RegioKompass Schweiz (RKS) is an independent guide to living and working in Swit
 ### Find work
 
 Browse Swiss vacancies [by occupation](https://jobs.rks.ch/en/occupations/) or [by canton](https://jobs.rks.ch/en/cantons/). Job listings link back to the employer’s original advert.
+
+
+### Find companies and shops
+
+Explore the [Swiss company directory](https://pro.rks.ch/en/) and the [Swiss shop directory](https://shops.rks.ch/en/shops/).
+
+### Sources and methods
+
+[About RKS](https://rks.ch/about-rks/) explains what the portal covers and where its information comes from. Contact [RKS Support](mailto:support@rks.ch) with corrections.
